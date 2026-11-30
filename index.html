@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ximena Grace — Creadora de contenido para adultos</title>
+<meta name="description" content="Ximena Grace — creadora de contenido para adultos, 18+. Contacto por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#ec4899;--pink-dark:#db2777;--pink-soft:#fbcfe8;--pink-bg:#fdf2f8;--ink:#3a2a31;--muted:#7a5a68;--wa:#25d366}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Jost',system-ui,sans-serif;background:var(--pink-bg);color:var(--ink);line-height:1.6}
+.langbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--pink-soft);padding:10px 16px;display:flex;justify-content:center;gap:6px;flex-wrap:wrap}
+.langbar button{font-family:inherit;font-size:13px;font-weight:600;padding:6px 13px;border-radius:999px;border:1.5px solid var(--pink-soft);background:#fff;color:var(--muted);cursor:pointer}
+.langbar button.active{background:var(--pink);border-color:var(--pink);color:#fff}
+.wrap{max-width:720px;margin:0 auto;padding:28px 20px 60px}
+.hero{text-align:center;padding:26px 0 10px}
+.logo{width:120px;height:120px;margin:0 auto 8px;border-radius:50%;background:linear-gradient(135deg,#f9a8d4,#ec4899 55%,#be185d);display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Great Vibes',cursive;font-size:56px;border:5px solid #fff;box-shadow:0 16px 40px rgba(236,72,153,.35)}
+.hero h1{font-family:'Great Vibes',cursive;font-size:52px;font-weight:400;color:var(--pink-dark);line-height:1.1}
+.hero .tag{font-size:17px;color:var(--muted);margin-top:6px}
+.badge{display:inline-block;margin-top:14px;padding:6px 16px;border-radius:999px;background:#fff;border:1.5px solid var(--pink-soft);color:var(--pink-dark);font-weight:600;font-size:14px}
+section{background:#fff;border:2px solid var(--pink-soft);border-radius:20px;padding:26px 24px;margin-top:22px;box-shadow:0 12px 32px rgba(236,72,153,.12)}
+section h2{font-size:22px;color:var(--pink-dark);margin-bottom:10px}
+section p{color:var(--ink);margin-bottom:10px}
+.services{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.svc{border:1.5px solid var(--pink-soft);border-radius:14px;padding:16px;text-align:center;font-weight:500;background:var(--pink-bg)}
+.svc span{display:block;font-size:26px;margin-bottom:4px}
+.note{font-size:14px;color:var(--muted)}
+.btn{display:inline-block;border:none;cursor:pointer;text-decoration:none;font-family:inherit;font-size:17px;font-weight:600;padding:14px 28px;border-radius:999px;margin-top:8px}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 8px 20px rgba(37,211,102,.35)}
+.center{text-align:center}
+footer{text-align:center;color:var(--muted);font-size:13px;margin-top:34px}
+footer a{color:var(--pink-dark);text-decoration:none;font-weight:600}
+/* Puerta 18+ */
+#gate{position:fixed;inset:0;z-index:100;background:rgba(253,242,248,.97);display:flex;align-items:center;justify-content:center;padding:20px}
+#gate .card{background:#fff;border:2px solid var(--pink-soft);border-radius:20px;max-width:480px;width:100%;padding:36px 28px;text-align:center;box-shadow:0 20px 60px rgba(236,72,153,.25)}
+#gate .eighteen{font-family:'Great Vibes',cursive;font-size:56px;color:var(--pink);line-height:1}
+#gate h2{font-size:22px;margin:8px 0 10px}
+#gate p{color:var(--muted);margin-bottom:22px}
+#gate .btn-pink{background:linear-gradient(135deg,var(--pink),var(--pink-dark));color:#fff;box-shadow:0 8px 20px rgba(236,72,153,.35)}
+#gate .btn-ghost{background:#fff;color:var(--ink);border:1.5px solid #e5d5dd}
+#gate .gatenote{font-size:13px;color:var(--muted);margin-top:16px}
+@media(max-width:560px){.services{grid-template-columns:1fr}.hero h1{font-size:44px}}
+</style>
+</head>
+<body>
+<div class="langbar" id="langbar">
+  <button data-lang="es" class="active">ES</button>
+  <button data-lang="en">EN</button>
+  <button data-lang="fr">FR</button>
+  <button data-lang="de">DE</button>
+  <button data-lang="zh">中文</button>
+  <button data-lang="pt">PT</button>
+</div>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="logo">XG</div>
+    <h1>Ximena Grace</h1>
+    <p class="tag" data-i18n="tag">Creadora de contenido para adultos</p>
+    <div><span class="badge">18+ · <span data-i18n="badge">Contenido para adultos</span></span></div>
+  </header>
+
+  <section>
+    <h2 data-i18n="about_h">Sobre mí</h2>
+    <p data-i18n="about_p1">Hola corazón, soy Ximena Grace. Una nena trans muy complaciente, amable, educada y muy atenta.</p>
+    <p data-i18n="about_p2">Ven y pasemos un momento agradable y divertido, lleno de experiencias nuevas e inolvidables. Estoy disponible para ti.</p>
+  </section>
+
+  <section>
+    <h2 data-i18n="svc_h">Servicios</h2>
+    <div class="services">
+      <div class="svc"><span>💖</span><span data-i18n="svc1">Encuentros privados</span></div>
+      <div class="svc"><span>✨</span><span data-i18n="svc2">Contenido exclusivo</span></div>
+      <div class="svc"><span>📹</span><span data-i18n="svc3">Videollamadas</span></div>
+      <div class="svc"><span>🌹</span><span data-i18n="svc4">Acompañamiento</span></div>
+    </div>
+    <p class="note" style="margin-top:14px" data-i18n="svc_note">Detalles y precios por WhatsApp.</p>
+  </section>
+
+  <section class="center">
+    <h2 data-i18n="contact_h">Contacto</h2>
+    <p data-i18n="contact_p">Escríbeme y organizamos tu momento.</p>
+    <a class="btn btn-wa" href="https://wa.me/5212212481754" target="_blank" rel="noopener" data-i18n="contact_btn">Escríbeme por WhatsApp</a>
+    <p class="note" style="margin-top:16px" data-i18n="site_note">El sitio oficial con todos los servicios y precios se mudará a su propio dominio. Próximamente.</p>
+  </section>
+
+  <footer>
+    <span data-i18n="disc">Contenido para mayores de 18 años.</span><br>
+    <span data-i18n="credit">Página por</span> <a href="https://tec-girl.github.io/" target="_blank" rel="noopener">Tec Girl</a>
+  </footer>
+</div>
+
+<div id="gate" role="dialog" aria-modal="true" aria-label="18+">
+  <div class="card">
+    <div class="logo">XG</div>
+    <div class="eighteen">18+</div>
+    <h2>Ximena Grace</h2>
+    <p data-i18n="gate_warn">Este sitio contiene contenido para adultos. Debes tener 18 años o más para entrar.</p>
+    <button class="btn btn-pink" id="enter" data-i18n="gate_enter">Sí, tengo 18 años o más — Entrar</button>
+    <a class="btn btn-ghost" href="https://www.google.com" data-i18n="gate_exit">Salir</a>
+    <p class="gatenote" data-i18n="gate_note">Al entrar confirmas que tienes la edad legal en tu país para ver contenido para adultos.</p>
+  </div>
+</div>
+
+<script>
+const T={
+es:{tag:"Creadora de contenido para adultos",badge:"Contenido para adultos",about_h:"Sobre mí",about_p1:"Hola corazón, soy Ximena Grace. Una nena trans muy complaciente, amable, educada y muy atenta.",about_p2:"Ven y pasemos un momento agradable y divertido, lleno de experiencias nuevas e inolvidables. Estoy disponible para ti.",svc_h:"Servicios",svc1:"Encuentros privados",svc2:"Contenido exclusivo",svc3:"Videollamadas",svc4:"Acompañamiento",svc_note:"Detalles y precios por WhatsApp.",contact_h:"Contacto",contact_p:"Escríbeme y organizamos tu momento.",contact_btn:"Escríbeme por WhatsApp",site_note:"El sitio oficial con todos los servicios y precios se mudará a su propio dominio. Próximamente.",disc:"Contenido para mayores de 18 años.",credit:"Página por",gate_warn:"Este sitio contiene contenido para adultos. Debes tener 18 años o más para entrar.",gate_enter:"Sí, tengo 18 años o más — Entrar",gate_exit:"Salir",gate_note:"Al entrar confirmas que tienes la edad legal en tu país para ver contenido para adultos."},
+en:{tag:"Adult content creator",badge:"Adult content",about_h:"About me",about_p1:"Hi sweetheart, I'm Ximena Grace. A very obliging trans girl — kind, polite and very attentive.",about_p2:"Come and let's spend a pleasant, fun moment together, full of new and unforgettable experiences. I'm available for you.",svc_h:"Services",svc1:"Private encounters",svc2:"Exclusive content",svc3:"Video calls",svc4:"Companionship",svc_note:"Details and prices on WhatsApp.",contact_h:"Contact",contact_p:"Message me and we'll plan your moment.",contact_btn:"Message me on WhatsApp",site_note:"The official site with all services and prices is moving to its own domain. Coming soon.",disc:"Content for adults 18+.",credit:"Page by",gate_warn:"This site contains adult content. You must be 18 or older to enter.",gate_enter:"Yes, I am 18 or older — Enter",gate_exit:"Exit",gate_note:"By entering you confirm you are of legal age in your country to view adult content."},
+fr:{tag:"Créatrice de contenu pour adultes",badge:"Contenu pour adultes",about_h:"À propos de moi",about_p1:"Bonjour mon cœur, je suis Ximena Grace. Une fille trans très complaisante, gentille, polie et très attentionnée.",about_p2:"Viens, passons un moment agréable et amusant, plein d'expériences nouvelles et inoubliables. Je suis disponible pour toi.",svc_h:"Services",svc1:"Rencontres privées",svc2:"Contenu exclusif",svc3:"Appels vidéo",svc4:"Accompagnement",svc_note:"Détails et tarifs sur WhatsApp.",contact_h:"Contact",contact_p:"Écris-moi et organisons ton moment.",contact_btn:"Écris-moi sur WhatsApp",site_note:"Le site officiel avec tous les services et tarifs déménagera vers son propre domaine. Bientôt disponible.",disc:"Contenu réservé aux plus de 18 ans.",credit:"Page par",gate_warn:"Ce site contient du contenu pour adultes. Vous devez avoir 18 ans ou plus pour entrer.",gate_enter:"Oui, j'ai 18 ans ou plus — Entrer",gate_exit:"Sortir",gate_note:"En entrant, vous confirmez avoir l'âge légal dans votre pays pour voir du contenu pour adultes."},
+de:{tag:"Creatorin von Inhalten für Erwachsene",badge:"Inhalte für Erwachsene",about_h:"Über mich",about_p1:"Hallo Schatz, ich bin Ximena Grace. Ein sehr zuvorkommendes Trans-Mädchen — freundlich, höflich und sehr aufmerksam.",about_p2:"Komm und verbringen wir einen angenehmen, lustigen Moment voller neuer und unvergesslicher Erlebnisse. Ich bin für dich da.",svc_h:"Leistungen",svc1:"Private Treffen",svc2:"Exklusive Inhalte",svc3:"Videoanrufe",svc4:"Begleitung",svc_note:"Details und Preise per WhatsApp.",contact_h:"Kontakt",contact_p:"Schreib mir und wir planen deinen Moment.",contact_btn:"Schreib mir auf WhatsApp",site_note:"Die offizielle Website mit allen Leistungen und Preisen zieht auf eine eigene Domain um. Demnächst verfügbar.",disc:"Inhalte nur für Personen ab 18 Jahren.",credit:"Seite von",gate_warn:"Diese Website enthält Inhalte für Erwachsene. Du musst 18 Jahre oder älter sein, um sie zu betreten.",gate_enter:"Ja, ich bin 18 Jahre oder älter — Eintreten",gate_exit:"Verlassen",gate_note:"Mit dem Betreten bestätigst du, dass du in deinem Land volljährig bist, um Inhalte für Erwachsene zu sehen."},
+zh:{tag:"成人内容创作者",badge:"成人内容",about_h:"关于我",about_p1:"你好，亲爱的，我是 Ximena Grace。我是一个非常体贴、友善、有礼貌、细心的跨性别女孩。",about_p2:"来吧，让我们一起度过愉快有趣的时光，充满全新难忘的体验。我随时为你服务。",svc_h:"服务",svc1:"私人会面",svc2:"独家内容",svc3:"视频通话",svc4:"陪伴",svc_note:"详情和价格请通过 WhatsApp 咨询。",contact_h:"联系方式",contact_p:"给我发消息，我们来安排你的时光。",contact_btn:"通过 WhatsApp 联系我",site_note:"包含全部服务和价格的官方网站即将迁移到自己的域名。敬请期待。",disc:"仅限 18 岁以上人士。",credit:"页面由",gate_warn:"本网站包含成人内容。您必须年满 18 岁才能进入。",gate_enter:"是的，我已满 18 岁 — 进入",gate_exit:"离开",gate_note:"进入即表示您确认您已达到所在国家/地区观看成人内容的法定年龄。"},
+pt:{tag:"Criadora de conteúdo adulto",badge:"Conteúdo adulto",about_h:"Sobre mim",about_p1:"Oi, coração, eu sou Ximena Grace. Uma menina trans muito complacente, amável, educada e muito atenta.",about_p2:"Venha e vamos passar um momento agradável e divertido, cheio de experiências novas e inesquecíveis. Estou disponível para você.",svc_h:"Serviços",svc1:"Encontros privados",svc2:"Conteúdo exclusivo",svc3:"Videochamadas",svc4:"Acompanhamento",svc_note:"Detalhes e preços pelo WhatsApp.",contact_h:"Contato",contact_p:"Fale comigo e vamos organizar o seu momento.",contact_btn:"Fale comigo no WhatsApp",site_note:"O site oficial com todos os serviços e preços vai mudar para seu próprio domínio. Em breve.",disc:"Conteúdo para maiores de 18 anos.",credit:"Página por",gate_warn:"Este site contém conteúdo adulto. Você precisa ter 18 anos ou mais para entrar.",gate_enter:"Sim, tenho 18 anos ou mais — Entrar",gate_exit:"Sair",gate_note:"Ao entrar, você confirma que tem a idade legal no seu país para ver conteúdo adulto."}
+};
+function applyLang(lang){
+  const t=T[lang]||T.es;
+  document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.getAttribute('data-i18n');if(t[k])el.textContent=t[k];});
+  document.querySelectorAll('#langbar button').forEach(b=>b.classList.toggle('active',b.dataset.lang===lang));
+  document.documentElement.lang=lang;
+  try{localStorage.setItem('xgs-lang',lang);}catch(e){}
+}
+document.querySelectorAll('#langbar button').forEach(b=>b.addEventListener('click',()=>applyLang(b.dataset.lang)));
+let saved='es';
+try{saved=localStorage.getItem('xgs-lang')||'es';}catch(e){}
+applyLang(T[saved]?saved:'es');
+const gate=document.getElementById('gate');
+let ok=false;
+try{ok=sessionStorage.getItem('xgs-adult-ok')==='1';}catch(e){}
+if(ok){gate.style.display='none';}
+document.getElementById('enter').addEventListener('click',()=>{
+  try{sessionStorage.setItem('xgs-adult-ok','1');}catch(e){}
+  gate.style.display='none';
+});
+</script>
+</body>
+</html>
